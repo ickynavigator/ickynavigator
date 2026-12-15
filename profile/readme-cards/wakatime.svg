@@ -148,7 +148,7 @@
             data-testid="lang-progress"
             x="341.26349999999996"
             y="0"
-            width="49.336499999999994"
+            width="49.243500000000004"
             height="8"
             fill="#858585"
           />
@@ -156,7 +156,7 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="390.59999999999997"
+            x="390.50699999999995"
             y="0"
             width="23.436"
             height="8"
@@ -166,7 +166,7 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="414.03599999999994"
+            x="413.9429999999999"
             y="0"
             width="20.274"
             height="8"
@@ -176,7 +176,7 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="434.30999999999995"
+            x="434.2169999999999"
             y="0"
             width="20.0415"
             height="8"
@@ -186,7 +186,7 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="454.35149999999993"
+            x="454.2584999999999"
             y="0"
             width="10.2765"
             height="8"
@@ -197,7 +197,7 @@
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#3178c6" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        TypeScript - 4,490 hrs 24 mins
+        TypeScript - 4,491 hrs 25 mins
       </text>
     </g>
   
